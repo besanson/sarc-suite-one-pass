@@ -1,0 +1,12 @@
+{
+  "title": "SARC Suite One-Pass",
+  "description": "Code for \"One Gate Is Not Enough: Composing Stateful Pre-Action Controls for Agentic AI\" (arXiv 2608.18360).",
+  "creators": [
+    {
+      "name": "Besanson, Gaston",
+      "affiliation": "Universidad Torcuato Di Tella"
+    }
+  ],
+  "license": "Apache-2.0",
+  "upload_type": "software"
+}
